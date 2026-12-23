@@ -244,7 +244,7 @@ h1,h2,h3,h4{font-family:var(--hd);font-weight:400;text-transform:uppercase;margi
 .stores svg{width:28px;height:28px;flex:none}.stores span{display:flex;flex-direction:column}.stores small{font:500 10.5px var(--ft);letter-spacing:.02em}
 
 .visit{display:grid;grid-template-columns:1.1fr 1fr;min-height:600px;background:var(--cr)}
-.vph{position:relative}.vimg{position:absolute;inset:0;overflow:hidden;background:#123d22}.vimg:before{content:"";position:absolute;inset:-30px;background:linear-gradient(rgba(18,61,34,.72),rgba(18,61,34,.72)),url(img/store-hd.webp) center/cover;filter:blur(16px)}.vimg:after{content:"";position:absolute;top:0;bottom:0;left:-18%;width:100%;background:linear-gradient(90deg,rgba(18,61,34,.6),rgba(29,90,51,.35) 45%,rgba(18,61,34,.7)),linear-gradient(0deg,rgba(18,61,34,.8),rgba(18,61,34,0) 55%),linear-gradient(rgba(124,194,67,.12),rgba(124,194,67,.12)),url(img/store-hd.webp) center/cover}
+.vph{position:relative}.vimg{position:absolute;inset:0;overflow:hidden;background:#1d201d}.vimg:before{content:"";position:absolute;inset:-30px;background:url(img/store-hd.webp) center/cover;filter:blur(16px) brightness(.5) sepia(.3) hue-rotate(60deg)}.vimg:after{content:"";position:absolute;top:0;bottom:0;left:-18%;width:100%;background:linear-gradient(90deg,rgba(18,61,34,.35),rgba(18,61,34,.12) 45%,rgba(18,61,34,.45)),linear-gradient(0deg,rgba(18,61,34,.55),rgba(18,61,34,0) 40%),url(img/store-hd.webp) center/cover}
 .vright{display:flex;align-items:center;padding:80px clamp(24px,5vw,60px) 80px 150px}
 .visit .tick{position:absolute;right:-90px;top:50%;width:340px;margin-top:-235px;z-index:3;background:#fffdf7;padding:30px 26px 32px;transform:rotate(3deg);box-shadow:0 30px 60px rgba(0,0,0,.28);font-family:var(--ft)}
 .visit .tick.on{transform:rotate(3deg)}
@@ -260,7 +260,7 @@ h1,h2,h3,h4{font-family:var(--hd);font-weight:400;text-transform:uppercase;margi
 .open:before{content:"";width:8px;height:8px;border-radius:50%;background:#43a72b;box-shadow:0 0 0 4px rgba(67,167,43,.2)}
 .open.cl{background:#fbe3e1;color:#a11d27}.open.cl:before{background:#b3202b;box-shadow:0 0 0 4px rgba(179,32,43,.18)}
 .vtx h2{font-size:clamp(34px,3.6vw,54px);margin:6px 0 14px}.vbt{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
-@media(max-width:1000px){.visit{grid-template-columns:1fr}.vimg:after{left:0;background-position:0 0,0 0,0 0,center 38%}.vright{flex-direction:column;padding:0 var(--pad) 60px;gap:36px}.visit .tick{position:relative;right:auto;top:auto;margin:-40px auto 0;width:min(340px,calc(100% - 40px));transform:rotate(2deg)}.vph{padding-top:460px}.vimg{bottom:auto;height:500px}.vright{padding:30px var(--pad) 60px}.vtx{text-align:center}.vtx .tx{margin-inline:auto}.vbt{justify-content:center}}
+@media(max-width:1000px){.visit{grid-template-columns:1fr}.vimg:after{left:0;background-position:0 0,0 0,center 38%}.vright{flex-direction:column;padding:0 var(--pad) 60px;gap:36px}.visit .tick{position:relative;right:auto;top:auto;margin:-40px auto 0;width:min(340px,calc(100% - 40px));transform:rotate(2deg)}.vph{padding-top:460px}.vimg{bottom:auto;height:500px}.vright{padding:30px var(--pad) 60px}.vtx{text-align:center}.vtx .tx{margin-inline:auto}.vbt{justify-content:center}}
 </style></head><body>
 <header class="hd"><div class="wrap">
  <a class="logo" href="#/" aria-label="Juicy Vegan home"><img src="img/logo.webp" alt="Juicy Vegan logo"></a>
