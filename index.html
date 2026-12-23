@@ -237,6 +237,30 @@ h1,h2,h3,h4{font-family:var(--hd);font-weight:400;text-transform:uppercase;margi
 .gopts .gsw.gd-green{background:linear-gradient(135deg,#1d5a33,#123d22)}.gopts .gsw.gd-red{background:linear-gradient(135deg,#d23a2f,#8d1820)}
 .gopts .gsw.gd-lime{background:linear-gradient(135deg,#8fd14f,#4f9a24)}.gopts .gsw.gd-dark{background:linear-gradient(135deg,#2a2a2a,#0f0f0f)}
 @media(max-width:900px){.ord,.gwrap{grid-template-columns:1fr}.cartbox,.gprev{position:static}.gsteps{grid-template-columns:1fr}.gform .r2{grid-template-columns:1fr}}
+
+.stores{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.stores a{display:inline-flex;align-items:center;gap:10px;background:#000;color:#fff;border:1px solid #a6a6a6;border-radius:10px;padding:8px 16px 8px 12px;min-width:160px;font:600 20px/1.05 var(--ft);letter-spacing:-.01em;transition:transform .3s,box-shadow .3s}
+.stores a:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.25)}
+.stores svg{width:28px;height:28px;flex:none}.stores span{display:flex;flex-direction:column}.stores small{font:500 10.5px var(--ft);letter-spacing:.02em}
+
+.visit{display:grid;grid-template-columns:1.1fr 1fr;min-height:600px;background:var(--cr)}
+.vph{position:relative}.vimg{position:absolute;inset:0;overflow:hidden;background:#123d22}.vimg:before{content:"";position:absolute;inset:-30px;background:linear-gradient(rgba(18,61,34,.72),rgba(18,61,34,.72)),url(img/store-hd.webp) center/cover;filter:blur(16px)}.vimg:after{content:"";position:absolute;top:0;bottom:0;left:-18%;width:100%;background:linear-gradient(90deg,rgba(18,61,34,.6),rgba(29,90,51,.35) 45%,rgba(18,61,34,.7)),linear-gradient(0deg,rgba(18,61,34,.8),rgba(18,61,34,0) 55%),linear-gradient(rgba(124,194,67,.12),rgba(124,194,67,.12)),url(img/store-hd.webp) center/cover}
+.vright{display:flex;align-items:center;padding:80px clamp(24px,5vw,60px) 80px 150px}
+.visit .tick{position:absolute;right:-90px;top:50%;width:340px;margin-top:-235px;z-index:3;background:#fffdf7;padding:30px 26px 32px;transform:rotate(3deg);box-shadow:0 30px 60px rgba(0,0,0,.28);font-family:var(--ft)}
+.visit .tick.on{transform:rotate(3deg)}
+.visit .tick:before,.visit .tick:after{content:"";position:absolute;left:0;right:0;height:14px;background:radial-gradient(circle at 7px 0,transparent 7px,#fffdf7 7.5px) 0 0/14px 14px repeat-x}
+.visit .tick:before{top:-13px;transform:rotate(180deg)}.visit .tick:after{bottom:-13px}
+.visit .tape{position:absolute;top:-18px;left:50%;width:110px;height:30px;background:rgba(124,194,67,.8);transform:translateX(-50%) rotate(-4deg);z-index:2}
+.visit .lg{display:flex;justify-content:space-between;align-items:center;border-bottom:2px dashed #d9c8a8;padding-bottom:14px;margin-bottom:14px}.visit .lg img{width:68px}
+.visit h3{font:400 28px var(--hd);color:var(--g);margin:0 0 6px}
+.visit .row{display:flex;justify-content:space-between;gap:10px;font-size:13.5px;padding:6px 0;border-bottom:1px dotted #e0d2b6}
+.visit .tot{display:flex;justify-content:space-between;font-weight:700;margin-top:14px;font-size:14px;color:var(--r)}
+.visit .bc{height:42px;margin-top:18px;background:repeating-linear-gradient(90deg,#222 0 2px,transparent 2px 4px,#222 4px 5px,transparent 5px 8px,#222 8px 11px,transparent 11px 12px)}
+.open{display:inline-flex;align-items:center;gap:7px;font:600 12px var(--ft);padding:5px 12px;border-radius:999px;background:#e6f4dc;color:#2d6a1e}
+.open:before{content:"";width:8px;height:8px;border-radius:50%;background:#43a72b;box-shadow:0 0 0 4px rgba(67,167,43,.2)}
+.open.cl{background:#fbe3e1;color:#a11d27}.open.cl:before{background:#b3202b;box-shadow:0 0 0 4px rgba(179,32,43,.18)}
+.vtx h2{font-size:clamp(34px,3.6vw,54px);margin:6px 0 14px}.vbt{display:flex;gap:10px;flex-wrap:wrap;margin-top:22px}
+@media(max-width:1000px){.visit{grid-template-columns:1fr}.vimg:after{left:0;background-position:0 0,0 0,0 0,center 38%}.vright{flex-direction:column;padding:0 var(--pad) 60px;gap:36px}.visit .tick{position:relative;right:auto;top:auto;margin:-40px auto 0;width:min(340px,calc(100% - 40px));transform:rotate(2deg)}.vph{padding-top:460px}.vimg{bottom:auto;height:500px}.vright{padding:30px var(--pad) 60px}.vtx{text-align:center}.vtx .tx{margin-inline:auto}.vbt{justify-content:center}}
 </style></head><body>
 <header class="hd"><div class="wrap">
  <a class="logo" href="#/" aria-label="Juicy Vegan home"><img src="img/logo.webp" alt="Juicy Vegan logo"></a>
@@ -298,7 +322,7 @@ h1,h2,h3,h4{font-family:var(--hd);font-weight:400;text-transform:uppercase;margi
 <section class="app"><div class="wrap agrid">
  <div class="phone rv"><img src="img/app.webp" alt="Juicy Vegan ordering app on a phone" loading="lazy"></div>
  <div><p class="kick rv">Mobile app</p><h2 class="h2 rv">Take Juicy Vegan<br>with you</h2><p class="tx rv">Download the app to order ahead, track your rewards and get first access to new menu items. Everything you need to make ordering easier, right on your phone.</p>
-  <div class="off rv"><b>10 points</b><span>on your first<br>app order</span></div><a class="btn rv" href="#/order">Order now</a></div>
+  <div class="off rv"><b>10 points</b><span>on your first<br>app order</span></div><div class="stores rv"><a href="https://apps.apple.com/us/app/juicy-vegan/id6753221119" target="_blank" rel="noopener" aria-label="Download on the App Store"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.46-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.9 1.15 9.15.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.42-3.65zM14.1 5.84c.63-.77 1.06-1.83.94-2.89-.91.04-2.01.61-2.66 1.37-.58.67-1.1 1.76-.96 2.8 1.01.08 2.05-.52 2.68-1.28z"/></svg><span><small>Download on the</small>App Store</span></a><a href="https://play.google.com/store/apps/details?id=com.tryperdiem.wh.juicyvegan" target="_blank" rel="noopener" aria-label="Get it on Google Play"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#00d7fe" d="M3.6 2.3c-.3.3-.4.7-.4 1.2v17c0 .5.1.9.4 1.2l9.5-9.7z"/><path fill="#ffce00" d="M16.3 15.2l-3.2-3.2 3.2-3.2 3.8 2.2c1.1.6 1.1 1.6 0 2.2z"/><path fill="#ff3a44" d="M16.3 15.2L13.1 12l-9.5 9.7c.4.4.9.4 1.6.1z"/><path fill="#00f076" d="M16.3 8.8L5.2 2.2c-.7-.4-1.2-.3-1.6.1l9.5 9.7z"/></svg><span><small>GET IT ON</small>Google Play</span></a></div></div>
 </div></section>
 
 <div class="mq" aria-hidden="true"><div class="tr" id="mq"></div></div>
@@ -316,6 +340,24 @@ h1,h2,h3,h4{font-family:var(--hd);font-weight:400;text-transform:uppercase;margi
   <div class="tc rv" style="--d:.2s"><div class="av">R</div><h4>Rakshantha E.</h4><small>Local Guide · Google</small><div class="st">★★★★★</div><p>"I finally tracked down the absolute best vegan burger."</p></div>
  </div>
 </div></section>
+<section class="visit" aria-label="Visit Juicy Vegan">
+ <div class="vph"><div class="vimg" role="img" aria-label="Juicy Vegan storefront on Waterloo Road"></div>
+  <div class="tick rv"><span class="tape"></span>
+   <div class="lg"><img src="img/logo.webp" alt=""><span class="open" id="vopen">Open now</span></div>
+   <h3>Your visit ticket</h3>
+   <div class="row"><span>Address</span><b>15430 Waterloo Rd</b></div>
+   <div class="row"><span>City</span><b>Cleveland, OH 44110</b></div>
+   <div class="row"><span>Mon – Fri</span><b>12 PM – 8 PM</b></div>
+   <div class="row"><span>Saturday</span><b>8:30 AM – 8 PM</b></div>
+   <div class="row"><span>Phone</span><b>(844) 685-4331</b></div>
+   <div class="tot"><span>Next door to</span><span>NuLife Fitness Camp</span></div>
+   <div class="bc" aria-hidden="true"></div>
+  </div>
+ </div>
+ <div class="vright">
+  <div class="vtx"><p class="kick rv">Visit us</p><h2 class="h2 rv">Come hungry.<br>Leave juicy.</h2><p class="tx rv">Our kitchen sits in the historic Waterloo Arts District, right off I-90. Grab your food, pick up an order or refuel after your workout next door.</p><p class="rv vbt"><a class="btn f" href="https://www.google.com/maps/dir/?api=1&amp;destination=Juicy%20Vegan%2C%2015430%20Waterloo%20Rd%2C%20Cleveland%2C%20OH%2044110" target="_blank" rel="noopener">Get directions</a><a class="btn" href="tel:+18446854331">Call us</a></p></div>
+ </div>
+</section>
 </main>
 
 <main data-page="about" hidden>
@@ -526,6 +568,9 @@ $('#gform').addEventListener('submit',e=>{e.preventDefault();const f=['#gto','#g
  $('#gres').textContent=`Thank you! A $${gst.a} gift card for ${$('#gto').value.trim()} is ready. Gift card checkout is a preview, so nothing was charged or sent.`});
 /* in-page scroll links */
 $$('[data-scroll]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();document.getElementById(a.dataset.scroll)?.scrollIntoView({behavior:'smooth'})}));
+
+/* open now badge (Cleveland time) */
+(()=>{const el=$('#vopen');if(!el)return;try{const p=Object.fromEntries(new Intl.DateTimeFormat('en-US',{timeZone:'America/New_York',weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date()).map(x=>[x.type,x.value]));const d=p.weekday,m=(+p.hour%24)*60+ +p.minute;const o=d==='Sat'?510:(d==='Sun'?null:720),c=1200;const open=o!==null&&m>=o&&m<c;el.textContent=open?'Open now · until 8 PM':'Closed now';el.classList.toggle('cl',!open)}catch(e){}})();
 /* router */
 const pages=$$('main[data-page]'),nf=pages.find(p=>p.dataset.page==='404'),TT=document.title;
 const show=()=>{const h=location.hash;let m;mn.classList.remove('open');mb.textContent='MENU';
